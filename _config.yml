@@ -1,0 +1,22 @@
+# GitHub Pages Configuration
+title: Your Portfolio
+description: A professional portfolio showcasing my experience and projects
+author: Your Name
+
+# Theme
+theme: jekyll-theme-minimal
+
+# URLs
+url: "https://rishiraj4721.github.io"
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-feed
+
+# Exclude from processing
+exclude:
+  - .gitignore
+  - README.md
+  - LICENSE

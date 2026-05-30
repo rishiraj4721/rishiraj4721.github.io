@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Your Name</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .resume-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+        .resume-header {
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+        .resume-header h1 {
+            margin: 0;
+            color: var(--text-dark);
+        }
+        .resume-header p {
+            margin: 0.5rem 0 0 0;
+            color: var(--text-light);
+        }
+        .resume-section {
+            margin-bottom: 2rem;
+        }
+        .resume-section h2 {
+            color: var(--primary-color);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        .resume-item {
+            margin-bottom: 1.5rem;
+        }
+        .resume-item h3 {
+            margin: 0;
+            color: var(--text-dark);
+        }
+        .resume-item-meta {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin: 0.25rem 0;
+        }
+        .resume-item p {
+            margin: 0.5rem 0 0 0;
+            color: var(--text-dark);
+        }
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            .navbar, footer, .resume-buttons {
+                display: none;
+            }
+            .resume-container {
+                max-width: 100%;
+                margin: 0;
+                border: none;
+                box-shadow: none;
+            }
+        }
+        .resume-buttons {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Your Name</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="apps.html">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="resume-buttons">
+            <button class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+            <a href="/" class="btn btn-secondary">Back to Portfolio</a>
+        </div>
+
+        <div class="resume-container">
+            <div class="resume-header">
+                <h1>Your Name</h1>
+                <p>Full Stack Developer | Software Engineer</p>
+                <p>Email: your.email@example.com | Phone: +91-XXXXXXXXXX | Location: City, Country</p>
+                <p>
+                    <a href="https://github.com/yourusername" target="_blank">GitHub</a> | 
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+                </p>
+            </div>
+
+            <!-- Professional Summary -->
+            <div class="resume-section">
+                <h2>Professional Summary</h2>
+                <p>
+                    Passionate full-stack software developer with X years of experience in building scalable web applications. 
+                    Proficient in modern web technologies and best practices. Strong problem-solving skills and commitment to 
+                    writing clean, maintainable code.
+                </p>
+            </div>
+
+            <!-- Experience -->
+            <div class="resume-section">
+                <h2>Professional Experience</h2>
+
+                <div class="resume-item">
+                    <h3>Senior Developer / Position Title</h3>
+                    <div class="resume-item-meta">Company Name | City, Country | Month Year – Present</div>
+                    <p>
+                        • Developed and maintained full-stack web applications using React and Node.js<br>
+                        • Led team of X developers on project achieving Y impact<br>
+                        • Improved application performance by Z%<br>
+                        • Mentored junior developers and conducted code reviews
+                    </p>
+                </div>
+
+                <div class="resume-item">
+                    <h3>Developer / Position Title</h3>
+                    <div class="resume-item-meta">Company Name | City, Country | Month Year – Month Year</div>
+                    <p>
+                        • Built responsive web interfaces using React and Vue.js<br>
+                        • Designed and implemented RESTful APIs using Node.js/Express<br>
+                        • Collaborated with UX team to implement pixel-perfect designs<br>
+                        • Participated in agile development using Git and CI/CD pipelines
+                    </p>
+                </div>
+
+                <div class="resume-item">
+                    <h3>Junior Developer / Position Title</h3>
+                    <div class="resume-item-meta">Company Name | City, Country | Month Year – Month Year</div>
+                    <p>
+                        • Developed features for internal tools and customer-facing applications<br>
+                        • Fixed bugs and performed code optimizations<br>
+                        • Wrote unit tests and integration tests for codebase<br>
+                        • Learned best practices and technologies from senior developers
+                    </p>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="resume-section">
+                <h2>Technical Skills</h2>
+                <div class="resume-item">
+                    <p>
+                        <strong>Languages:</strong> JavaScript, TypeScript, Python, HTML, CSS<br>
+                        <strong>Frontend:</strong> React, Vue.js, Next.js, TailwindCSS, Material-UI<br>
+                        <strong>Backend:</strong> Node.js, Express, Django, Flask<br>
+                        <strong>Databases:</strong> MongoDB, PostgreSQL, MySQL, Firebase<br>
+                        <strong>Tools & Platforms:</strong> Git, Docker, AWS, GitHub Pages, Vercel<br>
+                        <strong>Other:</strong> REST APIs, GraphQL, CI/CD, Agile/Scrum
+                    </p>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <div class="resume-section">
+                <h2>Education</h2>
+
+                <div class="resume-item">
+                    <h3>Bachelor of Technology in [Your Field]</h3>
+                    <div class="resume-item-meta">University Name | Graduation: Year</div>
+                    <p>GPA: X.XX/4.0 | Relevant Coursework: Data Structures, Algorithms, Web Development</p>
+                </div>
+            </div>
+
+            <!-- Projects -->
+            <div class="resume-section">
+                <h2>Notable Projects</h2>
+
+                <div class="resume-item">
+                    <h3>Project Name - <a href="#" target="_blank">Live Demo</a> | <a href="#" target="_blank">GitHub</a></h3>
+                    <div class="resume-item-meta">Technologies: React, Node.js, MongoDB</div>
+                    <p>
+                        Brief description of what the project does and the impact it had. 
+                        Highlight key features and technologies used.
+                    </p>
+                </div>
+
+                <div class="resume-item">
+                    <h3>Another Project - <a href="#" target="_blank">Live Demo</a> | <a href="#" target="_blank">GitHub</a></h3>
+                    <div class="resume-item-meta">Technologies: Vue.js, Firebase</div>
+                    <p>
+                        Description of the project, what problem it solves, and results achieved.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Certifications (Optional) -->
+            <div class="resume-section">
+                <h2>Certifications</h2>
+                <div class="resume-item">
+                    <p>
+                        • Certification Name | Issuing Organization | Year<br>
+                        • Another Certification | Organization | Year
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
